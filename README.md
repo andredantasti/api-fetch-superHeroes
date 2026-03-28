@@ -55,30 +55,31 @@ Esse método faz requisições HTTP e retorna uma Promise com os dados da API
 
 
 # 📚 Aprendizados
-Como consumir APIs REST
-Trabalhar com Promises e dados assíncronos
-Manipulação de DOM com JavaScript
-Tratamento de erros com .catch()
-📌 Melhorias futuras
- Adicionar loading spinner
- Melhorar UI/UX
- Implementar paginação
- Favoritar heróis
- Deploy online
+- Como consumir APIs REST
+- Trabalhar com Promises e dados assíncronos
+ - Manipulação de DOM com JavaScript
+- Tratamento de erros com .catch()
+
+# 📌 Melhorias futuras
+ - Adicionar loading spinner
+ - Melhorar UI/UX
+ - Implementar paginação
+ - Favoritar heróis
+ - Deploy online
 
 
 # 🤝 Contribuição
 
 Contribuições são bem-vindas!
 
-# Fork o projeto
-# Crie uma branch
+#Fork o projeto
+#Crie uma branch
 git checkout -b minha-feature
 
-# Commit
+#Commit
 git commit -m "feat: minha melhoria"
 
-# Push
+#Push
 git push origin minha-feature
 
 ## 📄 Licença
